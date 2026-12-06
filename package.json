@@ -1,0 +1,9 @@
+{
+  "name": "neptune-netease-meting",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0-or-later",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test addon.test.mjs" }
+}

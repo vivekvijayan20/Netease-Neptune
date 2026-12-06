@@ -1,0 +1,9 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/api?__p=" },
+    { "source": "/:path*", "destination": "/api?__p=:path*" }
+  ],
+  "functions": {
+    "api/index.mjs": { "maxDuration": 30 }
+  }
+}
